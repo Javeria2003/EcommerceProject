@@ -1,0 +1,60 @@
+                 ┌───────────────┐
+                 │     Home      │
+                 │ Welcome Msg   │
+                 │ Featured Prod │
+                 └──────┬────────┘
+                        │
+             Click "Products" Link
+                        │
+                        ▼
+                 ┌───────────────┐
+                 │   Products    │
+                 │ Image + Name  │
+                 │ Grid View     │
+                 └──────┬────────┘
+                        │
+           Click on Product Card
+                        │
+                        ▼
+                 ┌───────────────┐
+                 │ ProductDetail │
+                 │ Full Description
+                 │ Add to Cart Btn│
+                 └──────┬────────┘
+                        │
+          Add to Cart & Navigate
+                        │
+                        ▼
+                 ┌───────────────┐
+                 │      Cart     │
+                 │ Item Qty +/-  │
+                 │ Remove Items  │
+                 │ Cart Badge ↑  │
+                 │ Proceed Checkout
+                 └──────┬────────┘
+                        │
+                  Click Checkout
+                        │
+                        ▼
+                 ┌───────────────┐
+                 │   Checkout    │
+                 │ Shipping Addr │
+                 │ Place Order   │
+                 │ Success Msg   │
+                 └──────┬────────┘
+                        │
+                Order Sent to Backend
+                        │
+                        ▼
+                 ┌───────────────┐
+                 │    Backend    │
+                 │ Store Orders  │
+                 │ Update Stock  │
+                 └───────────────┘
+
+
+         ┌────────────────────────────┐
+         │       Admin Panel          │
+         │ Add/Edit/Delete Products   │
+         │ Protected Route (Admin)   │
+         └────────────────────────────┘

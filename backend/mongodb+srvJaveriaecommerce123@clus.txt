@@ -1,0 +1,1 @@
+mongodb+srv://Javeria:ecommerce123@cluster0.kkhojwv.mongodb.net/?appName=Cluster0

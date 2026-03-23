@@ -1,0 +1,31 @@
+ecommerce-fullstack-design/
+│
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   ├── .env
+│   └── models/
+│       └── product.js
+│
+├── frontend/
+│   ├── package.json
+│   ├── vite.config.js
+│   ├── index.css
+│   ├── main.jsx
+│   ├── App.jsx
+│   ├── context/
+│   │   ├── CartContext.jsx
+│   │   └── AuthContext.jsx
+│   ├── components/
+│   │   └── Navbar.jsx
+│   └── pages/
+│       ├── Home.jsx
+│       ├── Products.jsx
+│       ├── ProductDetail.jsx
+│       ├── Cart.jsx
+│       ├── Checkout.jsx
+│       ├── AdminPage.jsx
+│       ├── Login.jsx
+│       └── Register.jsx
+│
+└── README.md
